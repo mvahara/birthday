@@ -1,18 +1,18 @@
 const memories = [
     {
-        image: "images/falak-1.jpg",
+        image: "falak-1.jpg",
         caption: "Two pairs of shades, one unforgettable bond. Some memories never get old."
     },
     {
-        image: "images/falak-2.jpg",
+        image: "falak-2.jpg",
         caption: "Always facing different directions, but somehow always standing together."
     },
     {
-        image: "images/falak-3.jpg",
+        image: "falak-3.jpg",
         caption: "You were the star of the day, and I was lucky to be part of your story."
     },
     {
-        image: "images/falak-4.jpg",
+        image: "falak-4.jpg",
         caption: "Shaadi ke din bhi apne chhote bhai ko pareshan karna nahi chhoda!"
     },
     {
