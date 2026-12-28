@@ -1,0 +1,191 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at top, #38243a 0%, #17121e 45%, #09090f 100%);
+    color: #f8e9dc;
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow-x: hidden;
+    text-align: center;
+    padding: 35px 18px;
+}
+
+.finale-container {
+    width: 100%;
+    max-width: 760px;
+    position: relative;
+    z-index: 2;
+    animation: appear 1.5s ease;
+}
+
+.little-heading {
+    color: #d9b77e;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.cake {
+    font-size: 90px;
+    margin-bottom: 15px;
+    animation: cakeFloat 3s ease-in-out infinite;
+    filter: drop-shadow(0 0 20px #e8b96b55);
+}
+
+h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(35px, 8vw, 65px);
+    font-weight: 500;
+    letter-spacing: 5px;
+    color: #f4d8ae;
+}
+
+h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(55px, 12vw, 95px);
+    color: #e7b8c8;
+    letter-spacing: 5px;
+    margin-top: -8px;
+    text-shadow: 0 0 25px #e7b8c855;
+}
+
+.final-message {
+    font-size: 14px;
+    line-height: 2;
+    color: #d7c9ce;
+    margin: 25px auto 15px;
+}
+
+.birthday-wish {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px;
+    color: #e9c18c;
+    margin: 20px 0;
+}
+
+.signature {
+    font-size: 12px;
+    line-height: 1.8;
+    color: #b9a9b4;
+    margin-top: 30px;
+}
+
+button {
+    margin-top: 35px;
+    padding: 15px 30px;
+    border: 1px solid #d9b77e;
+    border-radius: 3px;
+    background: transparent;
+    color: #f4d8ae;
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: #d9b77e;
+    color: #17121e;
+    box-shadow: 0 0 25px #d9b77e66;
+    transform: translateY(-3px);
+}
+
+.heart {
+    position: fixed;
+    color: #d98ca9;
+    opacity: 0.35;
+    animation: floatHeart 7s ease-in-out infinite;
+    z-index: 1;
+}
+
+.heart-one {
+    top: 15%;
+    left: 12%;
+    font-size: 35px;
+}
+
+.heart-two {
+    top: 65%;
+    right: 12%;
+    font-size: 45px;
+    animation-delay: 2s;
+}
+
+.heart-three {
+    bottom: 10%;
+    left: 25%;
+    font-size: 25px;
+    animation-delay: 4s;
+}
+
+.confetti {
+    position: fixed;
+    top: 8%;
+    right: 20%;
+    color: #e8c17e;
+    font-size: 35px;
+    animation: floatHeart 5s ease-in-out infinite;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes cakeFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes floatHeart {
+    0%, 100% {
+        transform: translateY(0) rotate(0deg);
+    }
+    50% {
+        transform: translateY(-25px) rotate(10deg);
+    }
+}
+
+@media (max-width: 600px) {
+    .little-heading {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .cake {
+        font-size: 70px;
+    }
+
+    .final-message {
+        font-size: 12px;
+    }
+
+    .heart-one {
+        left: 5%;
+    }
+
+    .heart-two {
+        right: 5%;
+    }
+}
