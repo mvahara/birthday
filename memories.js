@@ -16,7 +16,7 @@ const memories = [
         caption: "Shaadi ke din bhi apne chhote bhai ko pareshan karna nahi chhoda!"
     },
     {
-        image: "images/falak-5.jpg",
+        image: "falak-5.jpg",
         caption: "One day, one photograph, a thousand feelings. I wish I could freeze this moment forever."
     }
 ];
