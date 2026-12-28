@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Surprise</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #000;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        video {
+            display: block;
+            width: 100%;
+            max-width: 900px;
+            max-height: 100vh;
+            object-fit: contain;
+        }
+    </style>
+</head>
+
+<body>
+
+    <video id="birthdayVideo" autoplay playsinline>
+        <source src="birthday.mp4" type="video/mp4">
+    </video>
+
+    <script>
+        const video = document.getElementById("birthdayVideo");
+
+        video.addEventListener("ended", function () {
+            window.location.href = "birthday.html";
+        });
+    </script>
+
+</body>
+</html>

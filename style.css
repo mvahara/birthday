@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #09090d;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+}
+
+.home {
+    min-height: 100vh;
+    width: 100%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    text-align: center;
+    padding: 35px 20px;
+    background:
+        radial-gradient(ellipse at 50% 45%,
+        #38242d 0%,
+        #17131b 42%,
+        #09090d 78%);
+}
+
+.home::before {
+    content: "";
+    position: absolute;
+    inset: 18px;
+    border: 1px solid rgba(218, 180, 125, 0.25);
+    pointer-events: none;
+}
+
+.film-label {
+    position: absolute;
+    top: 55px;
+    color: #c9a875;
+    font-size: 10px;
+    letter-spacing: 5px;
+}
+
+.content {
+    position: relative;
+    z-index: 1;
+    animation: appear 1.5s ease;
+}
+
+.intro {
+    color: #d6b9a8;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(55px, 10vw, 105px);
+    font-weight: 500;
+    line-height: 0.95;
+    letter-spacing: -2px;
+}
+
+h1 span {
+    color: #dfb879;
+    font-style: italic;
+}
+
+.line {
+    width: 75px;
+    height: 1px;
+    background: #c9a875;
+    margin: 30px auto;
+}
+
+.subtitle {
+    color: #d4c8c5;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.date {
+    color: #c9a875;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-top: 30px;
+}
+
+button {
+    margin-top: 38px;
+    padding: 15px 30px;
+    border: 1px solid #c9a875;
+    background: transparent;
+    color: white;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #c9a875;
+    color: #09090d;
+    transform: translateY(-3px);
+}
+
+button span {
+    margin-left: 12px;
+}
+
+.credit {
+    margin-top: 45px;
+    color: #a49a9b;
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+.bottom-text {
+    position: absolute;
+    bottom: 45px;
+    color: #a99a91;
+    font-size: 10px;
+    letter-spacing: 4px;
+}
+
+.bottom-text span {
+    color: #c9a875;
+    padding: 0 12px;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 600px) {
+    .film-label {
+        font-size: 8px;
+        letter-spacing: 3px;
+    }
+
+    h1 {
+        font-size: 60px;
+    }
+
+    .subtitle {
+        font-size: 11px;
+    }
+}
